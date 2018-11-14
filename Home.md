@@ -5,8 +5,7 @@ Ambos pertenecen a la **Primera Generación de Digimon**.
 
 Patamon | 
 ------------ | 
-![](https://github.com/Meirith/Markdown/blob/master/WikiResources/Patamon.png)
-Angemon | 
+![](https://github.com/Meirith/Markdown/blob/master/WikiResources/Patamon.png) Angemon | 
 ------------ |
 ![](https://github.com/Meirith/Markdown/blob/master/WikiResources/Angemon.png)
 
