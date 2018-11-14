@@ -8,5 +8,6 @@ Primer título | Segundo título
 Contenido celda 1 | Contenido celda 2
 ![](https://github.com/Meirith/Markdown/blob/master/WikiResources/Patamon.png)
 Contenido celda 1 | Contenido celda 2
+![](https://github.com/Meirith/Markdown/blob/master/WikiResources/Angemon.jpg)
 
 
