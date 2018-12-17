@@ -1,4 +1,4 @@
-Primer título | Segundo título
+Patamon | Segundo título
 ------------ | -------------
 ![](https://github.com/Meirith/Markdown/blob/master/WikiResources/Patamon.png)
 **Nivel:** | Infantil
