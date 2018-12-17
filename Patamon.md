@@ -1,4 +1,4 @@
-Patamon | Segundo título
+Patamon | Características
 ------------ | -------------
 ![](https://github.com/Meirith/Markdown/blob/master/WikiResources/Patamon.png)
 **Nivel:** | Infantil
