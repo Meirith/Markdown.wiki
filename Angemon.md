@@ -1,5 +1,3 @@
-# Angemon
-
 Angemon | Características
 ------------ | -------------
 ![](https://github.com/Meirith/Markdown/blob/master/WikiResources/Angemon.png)
